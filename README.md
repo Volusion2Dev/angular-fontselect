@@ -1,3 +1,5 @@
+This repository was archived by the owner on Jan 28, 2023. It is now read-only.
+
 Angular Font-Selector
 =====================
 
